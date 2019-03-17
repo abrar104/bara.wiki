@@ -1,2 +1,2 @@
 Welcome to the bara wiki!
-[abrar](https://www.poetryinurdu.com/)
+<a href="https://www.w3schools.com">Visit W3Schools.com!</a>
